@@ -244,16 +244,16 @@ AI 混合检测引擎：**行为基线 + 异常评分 + LLM因果推理**，智�
 
 | # | 仓库 | 语言 | ⭐ | 更新 | 简介 |
 |---|---|---|---|---|---|
-| 1 | [**hello-agents**](https://github.com/beijixingdeyan/hello-agents) | - | 0 | 2026-11-01 | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| 2 | [**claude-code-source-code**](https://github.com/beijixingdeyan/claude-code-source-code) | - | 2 | 2026-10-22 | Claude Code v2.1.88 Source Code |
-| 3 | [**rea**](https://github.com/beijixingdeyan/rea) | - | 0 | 2026-10-16 | Reverse engineer anything with agents, from app behavior ... |
-| 4 | [**voidforge**](https://github.com/beijixingdeyan/voidforge) | TypeScript | 2 | 2026-09-23 | 一款面向 miHoYo 技术栈的程序化开放世界生成引擎 |
-| 5 | [**re-sonance**](https://github.com/beijixingdeyan/re-sonance) | HTML | 3 | 2026-09-23 | 让过去的你，成为此刻的同伴。 |
-| 6 | [**aethergrid**](https://github.com/beijixingdeyan/aethergrid) | C++ | 3 | 2026-09-23 | 一个不依赖第三方库的 C++20 混沌工程沙盒。它把分布式系统中最棘手的故障模式变成可交互、可观察、可复现的“故障... |
-| 7 | [**AetherLife**](https://github.com/beijixingdeyan/AetherLife) | C++ | 3 | 2026-09-23 | C++20 无锁 Actor 运行时 + SIMD 活体世界模拟引擎：每个生物的大脑是一段 96 字节基因组，由有... |
-| 8 | [**SpectraPhysicsEngine**](https://github.com/beijixingdeyan/SpectraPhysicsEngine) | C++ | 3 | 2026-09-23 | 实时音频驱动的粒子物理可视化引擎 |
+| 1 | [**AegisFlow**](https://github.com/beijixingdeyan/AegisFlow) | Python | 4 | 2026-12-23 | AI-native Zero-Trust behavioral detection & autonomous-re... |
+| 2 | [**AniForge**](https://github.com/beijixingdeyan/AniForge) | Python | 4 | 2026-12-23 | 在 Blender 里用自然语言多轮对话，一步步「捏」出一个可渲染、可绑定、可动画的 |
+| 3 | [**hello-agents**](https://github.com/beijixingdeyan/hello-agents) | - | 0 | 2026-11-01 | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| 4 | [**claude-code-source-code**](https://github.com/beijixingdeyan/claude-code-source-code) | - | 2 | 2026-10-22 | Claude Code v2.1.88 Source Code |
+| 5 | [**rea**](https://github.com/beijixingdeyan/rea) | - | 0 | 2026-10-16 | Reverse engineer anything with agents, from app behavior ... |
+| 6 | [**voidforge**](https://github.com/beijixingdeyan/voidforge) | TypeScript | 2 | 2026-09-23 | 一款面向 miHoYo 技术栈的程序化开放世界生成引擎 |
+| 7 | [**re-sonance**](https://github.com/beijixingdeyan/re-sonance) | HTML | 3 | 2026-09-23 | 让过去的你，成为此刻的同伴。 |
+| 8 | [**aethergrid**](https://github.com/beijixingdeyan/aethergrid) | C++ | 3 | 2026-09-23 | 一个不依赖第三方库的 C++20 混沌工程沙盒。它把分布式系统中最棘手的故障模式变成可交互、可观察、可复现的“故障... |
 
-<sub>最后同步：2026-12-22 22:51 CST · 总数 **42** · 由 `auto-update.yml` 自动生成</sub>
+<sub>最后同步：2026-12-23 22:42 CST · 总数 **42** · 由 `auto-update.yml` 自动生成</sub>
 <!-- AUTO_REPOS_END -->
 
 ---
